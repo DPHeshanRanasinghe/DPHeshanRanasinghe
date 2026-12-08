@@ -1,338 +1,96 @@
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                          ANIMATED HEADER BANNER                          ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-<a href="https://github.com/DPHeshanRanasinghe">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=Heshan%20Ranasinghe&fontSize=60&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
-</a>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                        NUMBER-ART PORTRAIT                               ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-  <img src="./assets/heshan_numberart_reveal.gif" width="600" alt="Heshan Ranasinghe" />
-</div>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                        TYPING SVG (DYNAMIC INTRO)                        ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-  <a href="https://github.com/DPHeshanRanasinghe">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=820&lines=Engineering+at+the+intersection+of+ML+%26+Hardware;Computer+Vision+%E2%80%A2+Biomedical+AI+%E2%80%A2+Transformers;FPGA+Acceleration+%E2%80%A2+Edge+Inference+%E2%80%A2+Real-time+Systems;Building+systems+that+actually+deploy." alt="Typing intro" />
-  </a>
-</div>
-
-<br/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                        BADGES + PROFILE COUNTER                          ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-<p align="center">
-  <a href="https://github.com/DPHeshanRanasinghe">
-    <img src="https://komarev.com/ghpvc/?username=DPHeshanRanasinghe&label=Profile%20views&color=58a6ff&style=for-the-badge" alt="Profile views (updates daily)" />
-  </a>
-  <a href="https://github.com/DPHeshanRanasinghe?tab=followers">
-    <img src="https://img.shields.io/github/followers/DPHeshanRanasinghe?label=Followers&style=social" alt="Followers" />
-  </a>
-  <a href="https://github.com/DPHeshanRanasinghe?tab=repositories">
-    <img src="https://img.shields.io/github/stars/DPHeshanRanasinghe?label=Stars&style=social" alt="Stars" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Deep_Learning_%2B_Hardware-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Focus" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/heshan-ranasinghe-988b00290">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:hranasinghe505@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/DPHeshanRanasinghe">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,15,20&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                              ABOUT ME                                    ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> &nbsp;About Me
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-```yaml
-name:        Heshan Ranasinghe
-role:        Engineering Undergraduate
-university:  University of Moratuwa, Sri Lanka
-department:  Electronic & Telecommunication Engineering
-location:    Negombo, LK
-
-focus:
-  - Computer Vision
-  - Biomedical AI
-  - NLP / Transformers
-  - Quantitative ML
-  - FPGA & Edge Acceleration
-
-mindset:
-  - HDL on FPGAs → Transformers in PyTorch
-  - Research depth + production deployment
-  - Open to collaborations & research roles
-```
-
-</td>
-<td width="38%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="coding"/>
-</td>
-</tr>
-</table>
-
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,10,20,30&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                          RESEARCH DOMAINS                                ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> &nbsp;Research Domains
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 &nbsp;Computer Vision
-- **Detection & Segmentation** — YOLO, Mask R-CNN, SAM
-- **Representation Learning** — ViT, CLIP, contrastive pretraining
-- **FPGA Acceleration** — HDL pipelines, real-time edge inference
-
-`PyTorch` `OpenCV` `ONNX` `Verilog` `Vivado`
-
-</td>
-<td width="50%" valign="top">
-
-### 🩻 &nbsp;Biomedical AI
-- **3D Brain Tumor Segmentation** — multi-modal MRI ensemble, per-voxel uncertainty, XAI heatmaps
-- **Medical Imaging** — retinopathy grading (APTOS 2019)
-- **Wearable Systems** — embedded physiological inference
-
-`PyTorch` `MONAI` `SimpleITK` `YOLOv8` `RPi 5`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 &nbsp;NLP & Transformers
-- **Sequence Modeling** — attention, encoder–decoder
-- **Multimodal** — image captioning (Flickr8k / MS-COCO)
-- **LLM Fine-tuning** — task-specific, parameter-efficient
-
-`HuggingFace` `Transformers` `PyTorch`
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 &nbsp;Financial ML
-- **Time-Series Forecasting** — crypto, LSTM/Transformer hybrids
-- **Quantitative Strategies** — anomaly detection, signal extraction
-
-`Pandas` `NumPy` `PyTorch`
-
-</td>
-</tr>
-</table>
-
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,10,20,30&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                          SELECTED PROJECTS                               ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;Selected Projects
-
-<table>
-<thead>
-<tr>
-  <th align="left">Project</th>
-  <th align="left">Domain</th>
-  <th align="left">Stack</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td><strong>🧠 CranioVision</strong><br/><sub>AI-assisted clinical platform — 3D brain tumor segmentation with multi-model consensus, per-voxel uncertainty quantification, XAI attention heatmaps, and volumetric analysis from multi-modal MRI (T1, T1c, T2, FLAIR).</sub></td>
-  <td>Biomedical AI · CV</td>
-  <td><code>PyTorch</code> <code>MONAI</code> <code>SimpleITK</code></td>
-</tr>
-<tr>
-  <td><strong>⚡ Task-Driven Detection + FPGA</strong><br/><sub>DVcon India 2026 — HDL acceleration pipeline for YOLO-based detection on Xilinx FPGAs.</sub></td>
-  <td>Computer Vision · Edge AI</td>
-  <td><code>Verilog</code> <code>Vivado</code> <code>YOLOv8</code></td>
-</tr>
-<tr>
-  <td><strong>🤖 Autonomous Cleaning Robot</strong><br/><sub>EN2160 — ROS2 navigation stack with real-time vision and SLAM.</sub></td>
-  <td>Robotics · CV</td>
-  <td><code>RPLIDAR</code> <code>ROS2</code> <code>YOLOv8</code> <code>RPi 5</code></td>
-</tr>
-<tr>
-  <td><strong>👁️ Eye Disease Grading</strong><br/><sub>Diabetic retinopathy classification on APTOS 2019 — EfficientNet-B4, progressive unfreezing, 3-fold CV, TTA. Best QWK ≈ 0.934.</sub></td>
-  <td>Medical Imaging</td>
-  <td><code>PyTorch</code> <code>ONNX</code></td>
-</tr>
-<tr>
-  <td><strong>🖼️ Image Captioning</strong><br/><sub>CNN encoder + Transformer decoder, Flickr8k / MS-COCO.</sub></td>
-  <td>Multimodal NLP</td>
-  <td><code>PyTorch</code> <code>HuggingFace</code></td>
-</tr>
-</tbody>
-</table>
-
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,10,20,30&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                              TECH STACK                                  ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="32"> &nbsp;Tech Stack
 <div align="center">
 
-**Languages**
-<img src="https://skillicons.dev/icons?i=python,cpp,c,matlab,bash,latex&perline=6" />
-<br/>
-<img src="https://img.shields.io/badge/Verilog-FF6600?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/SystemVerilog-E60012?style=for-the-badge&logoColor=white" />
-<br/><br/>
+# Heshan Ranasinghe
 
-**Machine Learning / AI**
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4" />
-<br/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/MONAI-00A3E0?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<br/><br/>
+**Engineering Undergraduate · Visiting Research Student**
 
-**Hardware · Embedded · Robotics**
-<img src="https://skillicons.dev/icons?i=raspberrypi,arduino,linux&perline=3" />
-<br/>
-<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Intel_Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
-<img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white" />
-<img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-<br/><br/>
+University of Moratuwa &nbsp; | &nbsp; University of Sydney
 
-**Tools**
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,anaconda,latex,figma&perline=7" />
-</div>
+*Computer Vision · Representation Learning · Human-Centred AI · Efficient ML Systems*
 
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,10,20,30&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                          GITHUB STATISTICS                               ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32"> &nbsp;GitHub Statistics
-
-<div align="center">
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DPHeshanRanasinghe&theme=tokyonight" />
-  <img height="195" src="https://streak-stats.demolab.com?user=DPHeshanRanasinghe&theme=tokyonight&hide_border=true&background=0D1117&stroke=58a6ff&ring=58a6ff&fire=ff7b72&currStreakLabel=58a6ff" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DPHeshanRanasinghe&theme=tokyonight" />
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DPHeshanRanasinghe&theme=tokyonight" />
-</div>
-
-
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                          SNAKE ANIMATION                                 ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="32"> &nbsp;Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DPHeshanRanasinghe/DPHeshanRanasinghe/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DPHeshanRanasinghe/DPHeshanRanasinghe/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/DPHeshanRanasinghe/DPHeshanRanasinghe/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,10,20,30&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                             COMMUNITY                                    ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;Community & Leadership
-
-- 🎤 **Event Chair** — IEEE Signal Processing Society Student Branch Chapter · * MORA SP Cup (inaugural)* · University of Moratuwa
-- 💰 **Finance Committee Coordinator** — *AI Driven Srl Lanka*, IEEE Sri Lanka Section
-
-<!-- Animated divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,10,20,30&height=3" width="100%"/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                            QUOTE OF THE DAY                              ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;Today's Reflection
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                            CONNECT FOOTER                                ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
-
-<br/>
-
-<div align="center">
-
-### 🌐 &nbsp;Let's Connect
-
-<em>Open to collaborations in computer vision, biomedical AI, NLP, and quantitative ML.</em>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/heshan-ranasinghe-988b00290">
-  <img src="https://img.shields.io/badge/-Heshan%20Ranasinghe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:hranasinghe505@gmail.com">
-  <img src="https://img.shields.io/badge/-hranasinghe505@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/DPHeshanRanasinghe">
-  <img src="https://img.shields.io/badge/-DPHeshanRanasinghe-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heshan-ranasinghe-988b00290)
+[![Email](https://img.shields.io/badge/Email-475569?style=flat-square&logo=gmail&logoColor=white)](mailto:hranasinghe505@gmail.com)
+[![Repositories](https://img.shields.io/badge/Repositories-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/DPHeshanRanasinghe?tab=repositories)
 
 </div>
 
-<br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=140&section=footer&text=Thanks%20for%20visiting!&fontColor=ffffff&fontSize=22&fontAlignY=70&animation=fadeIn" width="100%" />
+## About Me
 
-<!-- ╔══════════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                                                                          ║ -->
-<!-- ║  SETUP NOTE: To enable the contribution snake animation, create the file ║ -->
-<!-- ║  .github/workflows/snake.yml in the special repo named                   ║ -->
-<!-- ║  DPHeshanRanasinghe/DPHeshanRanasinghe — instructions below in README.   ║ -->
-<!-- ║                                                                          ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════════╝ -->
+I am an Electronic and Telecommunication Engineering undergraduate at the University of Moratuwa, Sri Lanka, currently undertaking a research internship at the University of Sydney, Australia.
+
+My interests lie at the intersection of computer vision, machine learning, signal processing and intelligent systems. I am particularly interested in learning robust visual representations, understanding human movement and designing efficient models that can operate under real-world computational constraints.
+
+I enjoy studying research papers, reproducing existing methods, investigating their limitations and evaluating alternative approaches through controlled experiments.
+
+## Research Experience
+
+**University of Sydney, Australia** — Visiting Research Student  
+*School of Computer Science | November 2026 – Present*
+
+Contributing to the development of an Auslan (Australian Sign Language) learning system, with a focus on human-centred interactive technologies and on-device visual recognition.
+
+## Research Interests
+
+| Area | Topics of interest |
+| :--- | :--- |
+| **Visual Computing** | 3D computer vision, human pose and motion understanding, object detection and segmentation |
+| **Representation Learning** | Self-supervised learning, transformers, geometric representations and multimodal learning |
+| **Biomedical AI and Sensing** | Medical image analysis, physiological signal processing and vision-based sensing |
+| **Efficient Machine Learning** | Lightweight architectures, model quantisation, FPGA acceleration and edge inference |
+
+## Selected Projects
+
+| Project | Research focus and outcomes |
+| :--- | :--- |
+| **[Point-JEPA: Research Reproduction and Extensions](https://github.com/DPHeshanRanasinghe/EN3160-Image-Processing-and-Machine-Vision/tree/main/Research%20Paper%20%28Point%20JEPA%29/Point-JEPA)** | Self-supervised 3D point-cloud representation learning. Reproduced a frozen-encoder linear SVM baseline (93.60% accuracy) and compared alternative pooling strategies on ModelNet40 as part of a university team project. |
+| **[Task-Aware Object Detection](https://github.com/DPHeshanRanasinghe/COCO-on-GGNN-vs-FiLM)** | Language-conditioned object detection using YOLOv8n and MobileCLIP. Compared graph-based reasoning (GGNN) and feature-wise linear modulation (FiLM); the FiLM variant achieved 30.15% mAP@0.5 across 14 COCO-Tasks categories. |
+| **[CranioVision](https://github.com/DPHeshanRanasinghe/CranioVision)** | Research prototype for multimodal 3D brain tumour segmentation, anatomical analysis and visualisation. Compared three segmentation architectures and an ensemble on a BraTS 2024 subset; SwinUNETR achieved 0.7929 mean Dice on 30 held-out cases. |
+| **[WildPPG Analysis](https://github.com/DPHeshanRanasinghe/Wildppg-Analysis)** | Exploratory analysis of the WildPPG dataset from ETH Zurich, comparing classical signal processing, 1D CNNs, multi-site fusion and residual networks for heart-rate estimation. |
+| **[FiLM Hardware Acceleration](https://github.com/DPHeshanRanasinghe/FiLM-Hardware-DVcon-2026)** | PyTorch-to-Verilog workflow for INT8 neural network quantisation, RTL generation, simulation and FPGA synthesis of feature-wise modulation layers. |
+| **[Resource-Constrained CNN Classification](https://github.com/DPHeshanRanasinghe/EN3150-Pattern-Recognition)** | University team project comparing custom and pretrained CNNs on EuroSAT. The final lightweight CNN achieved 94.37% test accuracy using 46,373 trainable parameters. |
+
+<sub>Reported metrics refer to the experimental protocols documented in the respective repositories; they are not claims of generalisation or state-of-the-art performance.</sub>
+
+### Additional Projects
+
+[PulseVision — Camera-Based Physiological Sensing](https://github.com/DPHeshanRanasinghe/PulseVision) · [Diabetic Retinopathy Grading](https://github.com/DPHeshanRanasinghe/Detect-Diabetic-Retinopathy) · [Autonomous Robotics](https://github.com/DPHeshanRanasinghe/Robo-Car) · [Speaker Recognition](https://github.com/DPHeshanRanasinghe/An-Automatic-Speaker-Recognition-System)
+
+## Technical Skills
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-475569?style=flat-square&logo=linux&logoColor=white)
+
+</div>
+
+| Category | Technologies |
+| :--- | :--- |
+| Programming | Python, MATLAB, C, C++, Verilog, SystemVerilog, Bash |
+| Machine learning and vision | PyTorch, TensorFlow, OpenCV, scikit-learn, MONAI, Hugging Face, ONNX |
+| Scientific computing | NumPy, SciPy, pandas, Jupyter, MATLAB |
+| Hardware and robotics | FPGA, Vivado, Quartus, STM32, ESP32, Raspberry Pi, ROS 2, Altium Designer |
+| Development | Git, Linux, Docker, Conda, FastAPI, LaTeX |
+
+## Academic and Community Engagement
+
+- **Dean's List** — University of Moratuwa; Semester 1 GPA: 4.00/4.00.
+- **Event Co-Chair** — Inaugural MORA SP Cup, IEEE Signal Processing Society Student Branch Chapter, University of Moratuwa.
+- **Finance Committee Coordinator** — AI Driven Sri Lanka, IEEE Sri Lanka Section.
+
+---
+
+<div align="center">
+
+**Open to research collaborations in visual computing, representation learning, biomedical AI and efficient intelligent systems.**
+
+[LinkedIn](https://www.linkedin.com/in/heshan-ranasinghe-988b00290) · [Email](mailto:hranasinghe505@gmail.com)
+
+</div>
