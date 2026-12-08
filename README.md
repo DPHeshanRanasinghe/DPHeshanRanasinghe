@@ -30,8 +30,8 @@ I enjoy studying research papers, reproducing existing methods, investigating th
 | :--- | :--- |
 | Undergraduate, Electronic and Telecommunication Engineering | Visiting Research Student, School of Computer Science |
 | Currently in Semester 6 | November 2026 – Present |
-| Semester 1 GPA: **4.00/4.00** · Semester 2 GPA: **4.00/4.00** | Research internship in human-centred interactive systems |
-| Dean's List, including Semester 3 | Computer vision and on-device recognition |
+| Semester 1 & 2 GPA: **4.00/4.00**  | Research internship in human-centred interactive systems |
+| Dean's List, including Semester 3 & 4 | Computer vision and on-device recognition |
 
 <!-- Optional university logos: enable only after obtaining the relevant institutional permissions.
 Upload approved files to assets/uom-logo.png and assets/usyd-logo.png, then uncomment the following HTML block (remove the surrounding comment markers and these instructions).
